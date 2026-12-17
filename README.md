@@ -61,9 +61,11 @@ Project Vision: Transform manual customer enquiry management into an intelligent
 
 ### Output:
 
+### Google Sheets:
+
 <img width="1715" height="270" alt="image" src="https://github.com/user-attachments/assets/f70d17d6-726e-4973-aa57-36e35e8f3819" />
 
-
+### Generated Email: 
 
 <img width="1554" height="603" alt="image" src="https://github.com/user-attachments/assets/c676354b-cad7-4a35-9248-cbec63eee7f1" />
 
